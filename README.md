@@ -2,202 +2,184 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/header-movil-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/header-movil-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="Luis Miguel Giraldo Hurtado. Diseño, construyo y ayudo a vender. Full-stack y QA automation.">
+  <img src="./assets/header-light.svg" width="100%" alt="Luis Miguel Giraldo Hurtado. I design, build and help sell. Full-stack and QA automation.">
 </picture>
 
 <p align="center">
-  <a href="#proyectos">Proyectos</a> · <a href="#habilidades">Habilidades</a> · <a href="#como-trabajo">Cómo trabajo</a> · <a href="#contacto">Contacto</a> · <a href="#english">English</a>
+  <a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#how-i-work">How I work</a> · <a href="#contact">Contact</a> · <a href="#espanol">Español</a>
 </p>
 
-Hola, soy Luis Miguel. Estudio Ingeniería de Sistemas en la Universidad de Medellín (2023-2027). Me gusta llevar un producto completo: entender qué necesita el negocio, construirlo, probarlo y ponerlo a funcionar. También administro una tienda en Shopify y manejo pauta digital, así que pienso en lo que pasa después del despliegue.
+Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, Colombia (2023-2027). I like taking a product all the way: understanding what the business needs, building it, testing it and putting it to work. I also run a Shopify store and manage paid ads, so I think about what happens after the release.
 
-<a id="proyectos"></a>
+<a id="projects"></a>
 
-## Clientes reales, en línea hoy
+## Real clients, live today
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://jorgehrestrepo.com"><img src="./assets/recorrido-tienda.gif" width="100%" alt="Recorrido por la tienda en línea de Jorge H. Restrepo"></a>
-<h3><a href="https://jorgehrestrepo.com">Tienda Jorge H. Restrepo</a></h3>
-<p>Catálogo, pedidos por WhatsApp y panel de administración para un negocio de equipos de impresión y papelería. Clean Architecture, más de 1.400 pruebas automatizadas y CI en GitHub Actions.</p>
+<a href="https://jorgehrestrepo.com"><img src="./assets/recorrido-tienda.gif" width="100%" alt="Tour of the Jorge H. Restrepo online store"></a>
+<h3><a href="https://jorgehrestrepo.com">Jorge H. Restrepo online store</a></h3>
+<p>Catalog, WhatsApp orders and admin panel for a printing equipment and stationery business. Clean Architecture checked automatically, server-side prices, more than 1,400 automated tests and CI in GitHub Actions.</p>
 <p><code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Vitest</code> <code>Playwright</code></p>
+<p><a href="https://jorgehrestrepo.com">Visit site</a> · <a href="https://github.com/hurluis/tienda-h-restrepo">View code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://huellaverde.co"><img src="./assets/recorrido-huella.gif" width="100%" alt="Recorrido por el sitio web de Huella Verde"></a>
+<a href="https://huellaverde.co"><img src="./assets/recorrido-huella.gif" width="100%" alt="Tour of the Huella Verde website"></a>
 <h3><a href="https://huellaverde.co">Huella Verde</a></h3>
-<p>Sitio de una empresa de servicios socioambientales. Desarrollo, animaciones con el scroll, SEO técnico con datos estructurados, dominio propio y despliegue en Vercel.</p>
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>SEO</code> <code>Vercel</code></p>
+<p>Website for a social and environmental services company. Custom animation engine on a single frame loop that respects reduced motion, async form with bot trap and send limit, and JSON-LD structured data.</p>
+<p><code>JavaScript</code> <code>CSS Grid</code> <code>Bootstrap</code> <code>Fetch API</code> <code>Schema.org</code></p>
+<p><a href="https://huellaverde.co">Visit site</a> · <a href="https://github.com/hurluis/Proyecto_HuellaVerde">View code</a></p>
 </td>
 </tr>
 </table>
 
-## Otros proyectos
+## More projects
 
-Abre cada uno para ver cuál fue mi parte.
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/hurluis/landingforge"><img src="./assets/recorrido-landingforge.gif" width="100%" alt="LandingForge: from a product photo to its sales page"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/hurluis/landingforge">LandingForge</a></h3>
+<p>From a product photo to its sales page, with AI. Team of two with <a href="https://github.com/Santiago-mg">Santiago González</a>, who built the admin panel, PostgreSQL support and accessibility.</p>
+<p><b>My part:</b> the initial platform (prompt methodology as code, wizard, and data, AI and session layers behind interfaces) and the current website.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>Gemini</code></p>
+<p><a href="https://github.com/hurluis/landingforge">View code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects">XWiki verification</a></h3>
+<p>University team project testing the REST API of XWiki, an open source platform, on a fork.</p>
+<p><b>My part:</b> object management. Unit tests designed from a path table, BDD scenarios, end-to-end tests, SonarQube analysis and Jenkins pipeline.</p>
+<p><code>JUnit</code> <code>Cucumber</code> <code>Cypress</code> <code>Playwright</code> <code>SonarQube</code> <code>Jenkins</code></p>
+<p><a href="https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects">View tests</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/EritzSM/CocinaCompartida">Cocina Compartida</a></h3>
+<p>Recipe sharing platform built by a university team.</p>
+<p><b>My part:</b> quality. Frontend and backend unit tests, end-to-end tests with Cypress and Stagehand, and Docker Compose adjustments.</p>
+<p><code>Angular</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Docker</code></p>
+<p><a href="https://github.com/EritzSM/CocinaCompartida">View code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/andresmendoza59/veterinaria-flutter">Collaborative trip planner</a></h3>
+<p>Mobile app to plan a group trip within a fixed budget, built with <a href="https://github.com/andresmendoza59">Andrés Mendoza</a> and <a href="https://github.com/Santiago-mg">Santiago González</a>.</p>
+<p><b>My part:</b> domain models and rules, HTTP catalog, local-first storage and Firestore sync with transactions and role-based security rules.</p>
+<p><code>Flutter</code> <code>Dart</code> <code>Drift</code> <code>Firestore</code></p>
+<p><a href="https://github.com/andresmendoza59/veterinaria-flutter">View code</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/hurluis/mi-boleta-web">Mi Boleta</a></h3>
+<p>Raffle and lottery ticket manager with filtered search and a dashboard of upcoming draws.</p>
+<p><b>My part:</b> the whole frontend, organized with Clean Architecture on top of a REST API.</p>
+<p><code>Next.js</code> <code>TypeScript</code> <code>TanStack&nbsp;Query</code> <code>Zod</code> <code>Vitest</code></p>
+<p><a href="https://github.com/hurluis/mi-boleta-web">View code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/JULILYHERRERA/AIRBNB_GESTION">Accommodation bookings</a></h3>
+<p>Booking app built by a university team and deployed to Kubernetes.</p>
+<p><b>My part:</b> backend, booking flow, Docker images and monitoring.</p>
+<p><code>FastAPI</code> <code>Docker</code> <code>Kubernetes</code> <code>Prometheus</code> <code>Grafana</code></p>
+<p><a href="https://github.com/JULILYHERRERA/AIRBNB_GESTION">View code</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/hurluis/spring-petclinic">spring-petclinic</a></h3>
+<p>Fork of the Spring sample app, used to practice delivery pipelines.</p>
+<p><b>My part:</b> the Dockerfile and the Jenkinsfile that build and publish the image.</p>
+<p><code>Java</code> <code>Docker</code> <code>Jenkins</code></p>
+<p><a href="https://github.com/hurluis/spring-petclinic">View code</a></p>
+</td>
+</tr>
+</table>
 
-<details open>
-<summary><b>LandingForge</b>: de la foto de un producto a su página de venta, con IA</summary>
-<br>
+<a id="skills"></a>
 
-Equipo de dos con [Santiago González](https://github.com/Santiago-mg).
+## Skills
 
-**Mi parte:** la plataforma inicial (metodología de prompts como código, asistente y capas de datos, IA y sesión detrás de interfaces) y la página actual. Santiago construyó el panel de administración, PostgreSQL y la accesibilidad.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>Web and mobile</h3>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="36" height="36" alt="Flutter" title="Flutter"></p>
+<p><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code> <code>Python</code> <code>Flutter</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>Testing and quality</h3>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" width="36" height="36" alt="Playwright" title="Playwright">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cypress/69D3A7"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cypressio/cypressio-original.svg" width="36" height="36" alt="Cypress" title="Cypress"></picture>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg" width="36" height="36" alt="Vitest" title="Vitest">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/junit/junit-original.svg" width="36" height="36" alt="JUnit" title="JUnit">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cucumber/cucumber-plain.svg" width="36" height="36" alt="Cucumber (BDD)" title="Cucumber (BDD)">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sonarqube/sonarqube-original.svg" width="36" height="36" alt="SonarQube" title="SonarQube"></p>
+<p><code>Playwright</code> <code>Cypress</code> <code>Vitest</code> <code>JUnit</code> <code>Cucumber&nbsp;(BDD)</code> <code>SonarQube</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>DevOps and cloud</h3>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" title="Docker">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kubernetes/kubernetes-original.svg" width="36" height="36" alt="Kubernetes" title="Kubernetes">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jenkins/jenkins-original.svg" width="36" height="36" alt="Jenkins" title="Jenkins">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" width="36" height="36" alt="GitHub Actions" title="GitHub Actions">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/ffffff"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vercel/vercel-original.svg" width="36" height="36" alt="Vercel" title="Vercel"></picture>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="36" height="36" alt="AWS" title="AWS"></p>
+<p><code>Docker</code> <code>Kubernetes</code> <code>Jenkins</code> <code>GitHub&nbsp;Actions</code> <code>Vercel</code> <code>AWS</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>Databases</h3>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" width="36" height="36" alt="Supabase" title="Supabase">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/4479A1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL"></picture>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/oracle/oracle-original.svg" width="36" height="36" alt="Oracle" title="Oracle">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/firebase/firebase-original.svg" width="36" height="36" alt="Firebase" title="Firebase"></p>
+<p><code>PostgreSQL</code> <code>Supabase</code> <code>MySQL</code> <code>Oracle</code> <code>Firebase</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Architecture</h3>
+<p><img src="./assets/icono-clean.svg" width="36" height="36" alt="Clean Architecture" title="Clean Architecture">&nbsp; <img src="./assets/icono-c4.svg" width="36" height="36" alt="C4 model" title="C4 model">&nbsp; <img src="./assets/icono-archimate.svg" width="36" height="36" alt="ArchiMate" title="ArchiMate"></p>
+<p><code>Clean&nbsp;Architecture</code> <code>C4&nbsp;model</code> <code>ArchiMate</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>E-commerce and ads</h3>
+<p><img src="https://cdn.simpleicons.org/shopify" width="36" height="36" alt="Shopify" title="Shopify">&nbsp; <img src="https://cdn.simpleicons.org/meta" width="36" height="36" alt="Meta Ads" title="Meta Ads">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/tiktok/ffffff"><img src="https://cdn.simpleicons.org/tiktok/000000" width="36" height="36" alt="TikTok Ads" title="TikTok Ads"></picture>&nbsp; <img src="https://cdn.simpleicons.org/googleads" width="36" height="36" alt="Google Ads" title="Google Ads">&nbsp; <img src="./assets/icono-video.svg" width="36" height="36" alt="Video editing" title="Video editing"></p>
+<p><code>Shopify</code> <code>Meta&nbsp;Ads</code> <code>TikTok&nbsp;Ads</code> <code>Google&nbsp;Ads</code> <code>Video&nbsp;editing</code></p>
+</td>
+</tr>
+</table>
 
-`Next.js` `TypeScript` `Gemini` · [Ver código](https://github.com/hurluis/landingforge)
+<a id="how-i-work"></a>
 
-</details>
-<details>
-<summary><b>Verificación de XWiki</b>: pruebas sobre una plataforma open source</summary>
-<br>
-
-Proyecto universitario en equipo, sobre un fork de XWiki.
-
-**Mi parte:** la gestión de objetos. Pruebas unitarias a partir de una tabla de caminos, BDD con Cucumber, E2E con Cypress y Playwright, análisis en SonarQube y pipeline en Jenkins.
-
-`JUnit` `Cucumber` `Cypress` `Playwright` `SonarQube` `Jenkins` · [Ver pruebas](https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects)
-
-</details>
-<details>
-<summary><b>CocinaCompartida</b>: calidad de una plataforma de recetas</summary>
-<br>
-
-Proyecto universitario en equipo.
-
-**Mi parte:** pruebas unitarias de frontend y backend, pruebas E2E con Cypress y Stagehand, y ajustes de Docker Compose.
-
-`Angular` `NestJS` `PostgreSQL` `Docker` · [Ver código](https://github.com/EritzSM/CocinaCompartida)
-
-</details>
-<details>
-<summary><b>Itinerario colaborativo</b>: app móvil para viajar sin pasarse del presupuesto</summary>
-<br>
-
-Proyecto universitario con [Andrés Mendoza](https://github.com/andresmendoza59) y [Santiago González](https://github.com/Santiago-mg).
-
-**Mi parte:** modelos y reglas de negocio, catálogo por HTTP, guardado local primero con Drift y sincronización con Firestore, con transacciones y reglas de seguridad por rol.
-
-`Flutter` `Dart` `Drift` `Firestore` · [Ver código](https://github.com/andresmendoza59/veterinaria-flutter)
-
-</details>
-<details>
-<summary><b>Más proyectos</b>: rifas, reservas y contenedores</summary>
-<br>
-
-- **[Mi Boleta](https://github.com/hurluis/mi-boleta-web):** administrador de boletas de rifas y sorteos. Next.js, TypeScript, TanStack Query, Zod y Vitest.
-- **[Reservas de alojamiento](https://github.com/JULILYHERRERA/AIRBNB_GESTION)**, en equipo: FastAPI, Docker, Kubernetes, Prometheus y Grafana. Trabajé en el backend, las reservas y el monitoreo.
-- **[spring-petclinic](https://github.com/hurluis/spring-petclinic)** (fork): Dockerfile y Jenkinsfile para construir y publicar la imagen.
-
-</details>
-
-<a id="habilidades"></a>
-
-## Habilidades
-
-Abre cada área.
-
-<details open>
-<summary><b>Desarrollo web y móvil</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cnodejs%2Cpy%2Cflutter&perline=8&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cnodejs%2Cpy%2Cflutter&perline=8&theme=light" height="44" alt="TypeScript, React, Next.js, Node.js, Python y Flutter">
-</picture>
-
-TypeScript, React, Next.js, Node.js, Python, Flutter.
-
-</details>
-<details>
-<summary><b>Datos</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cfirebase&perline=8&theme=dark">
-  <img src="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cfirebase&perline=8&theme=light" height="44" alt="PostgreSQL, Supabase, MySQL y Firebase">
-</picture>
-
-SQL, PostgreSQL, Supabase, MySQL, Oracle, Firebase.
-
-</details>
-<details>
-<summary><b>Pruebas y calidad</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cypress%2Cvitest&perline=8&theme=dark">
-  <img src="https://skillicons.dev/icons?i=cypress%2Cvitest&perline=8&theme=light" height="44" alt="Cypress y Vitest">
-</picture>
-
-Playwright, Cypress, Vitest, BDD, SonarQube.
-
-</details>
-<details>
-<summary><b>DevOps y nube</b></summary>
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cjenkins%2Cgithubactions%2Cvercel%2Caws&perline=8&theme=dark">
-  <img src="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Cjenkins%2Cgithubactions%2Cvercel%2Caws&perline=8&theme=light" height="44" alt="Docker, Kubernetes, Jenkins, GitHub Actions, Vercel y AWS">
-</picture>
-
-Docker, Kubernetes, Jenkins, GitHub Actions, Vercel, AWS.
-
-</details>
-<details>
-<summary><b>Arquitectura</b></summary>
-<br>
-
-Clean Architecture, modelo C4, ArchiMate.
-
-</details>
-<details>
-<summary><b>Comercio y marketing</b></summary>
-<br>
-
-Shopify, Meta Ads, TikTok Ads, Google Ads y edición de video.
-
-</details>
-
-<a id="como-trabajo"></a>
-
-## Cómo trabajo
+## How I work
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/flujo-movil-dark.svg">
   <source media="(max-width: 600px)" srcset="./assets/flujo-movil-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/flujo-dark.svg">
-  <img src="./assets/flujo-light.svg" width="100%" alt="Mi forma de trabajar en cinco etapas: diseño, código, pruebas, CI/CD y en producción.">
+  <img src="./assets/flujo-light.svg" width="100%" alt="How I work, in five stages: design, code, tests, CI/CD and production.">
 </picture>
 
-1. **Diseño:** primero entiendo el problema y dibujo la solución.
-2. **Código:** capas claras, para que el proyecto pueda crecer.
-3. **Pruebas:** la calidad se construye junto con la funcionalidad.
-4. **CI/CD:** cada cambio se verifica de forma automática.
-5. **En producción:** lo publico y reviso que sirva a quien lo usa.
+1. **Design:** I understand the problem first and draw the solution.
+2. **Code:** clear layers, so the project can grow.
+3. **Tests:** quality is built together with the feature.
+4. **CI/CD:** every change is checked automatically.
+5. **Production:** I ship it and check that it works for the people who use it.
 
-<a id="contacto"></a>
+<a id="contact"></a>
 
-## Contacto
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/luis-miguel-giraldo-hurtado) · [jorgehrestrepo.com](https://jorgehrestrepo.com) · [huellaverde.co](https://huellaverde.co)
 
-<a id="english"></a>
+Spanish (native) and English (B2 level, certification in progress).
+
+<a id="espanol"></a>
 
 <details>
-<summary><b>English version</b></summary>
+<summary><b>Versión en español</b></summary>
+<br>
 
-Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, Colombia (2023-2027). I work as a full-stack developer with a focus on QA automation: I design, build and help sell.
+Hola, soy Luis Miguel. Estudio Ingeniería de Sistemas en la Universidad de Medellín (2023-2027). Me gusta llevar un producto completo: entender qué necesita el negocio, construirlo, probarlo y ponerlo a funcionar.
 
-**Featured work**
+- **[Tienda Jorge H. Restrepo](https://jorgehrestrepo.com)** ([código](https://github.com/hurluis/tienda-h-restrepo)): catálogo, pedidos por WhatsApp y panel de administración, con Clean Architecture y más de 1.400 pruebas automatizadas.
+- **[Huella Verde](https://huellaverde.co)** ([código](https://github.com/hurluis/Proyecto_HuellaVerde)): sitio con motor de animación propio en JavaScript, formulario asíncrono con antispam y datos estructurados.
+- **[LandingForge](https://github.com/hurluis/landingforge)**: de la foto de un producto a su página de venta, con IA. Construí la plataforma inicial y la página actual; Santiago González, el panel de administración, PostgreSQL y la accesibilidad.
+- **[Verificación de XWiki](https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects)**: pruebas unitarias, BDD y de extremo a extremo, SonarQube y Jenkins, en equipo.
 
-- [Tienda Jorge H. Restrepo](https://jorgehrestrepo.com): a real client's online store with catalog, WhatsApp orders and admin panel. Next.js, TypeScript, PostgreSQL, Clean Architecture, 1,400+ automated tests.
-- [Huella Verde](https://huellaverde.co) ([code](https://github.com/hurluis/Proyecto_HuellaVerde)): site for a social and environmental company, with its own domain and SEO.
-- [LandingForge](https://github.com/hurluis/landingforge): from a product photo to its sales page with AI (Gemini). Built with [Santiago González](https://github.com/Santiago-mg): I built the initial platform and the current page; Santiago built the admin panel, PostgreSQL and accessibility.
-- [Collaborative trip itinerary](https://github.com/andresmendoza59/veterinaria-flutter): Flutter app by a university team of three. My part: domain rules, HTTP catalog, Drift local-first storage, Firestore sync and security rules.
-- [XWiki verification](https://github.com/emmanuelcalad0615/xwiki-platform): university team testing of the open source XWiki (not built by us). Unit, BDD and E2E tests, SonarQube, Jenkins.
-- [CocinaCompartida](https://github.com/EritzSM/CocinaCompartida): university team project. My part: unit and E2E test automation.
-
-**How I work:** design, code, tests, CI/CD, production.
+Trabajo como desarrollador full-stack con enfoque en QA automation.
 
 </details>
