@@ -6,7 +6,7 @@
 </picture>
 
 <p align="center">
-  <a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#how-i-work">How I work</a> · <a href="#contact">Contact</a> · <a href="#espanol">Español</a>
+  <a href="#projects">Projects</a> · <a href="#skills">Skills</a> · <a href="#certificates">Certificates</a> · <a href="#how-i-work">How I work</a> · <a href="#contact">Contact</a> · <a href="#espanol">Español</a>
 </p>
 
 Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, Colombia (2023-2027). I like taking a product all the way: understanding what the business needs, building it, testing it and putting it to work. I also run a Shopify store and manage paid ads, so I think about what happens after the release.
@@ -142,6 +142,35 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 </tr>
 </table>
 
+<a id="certificates"></a>
+
+## Cybersecurity certificates
+
+Three courses by the Fortinet Training Institute, matching its NSE 1, 2 and 3 levels.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/hurluis/portafolio/blob/main/public/certificates/fortinet-cybersecurity-and-cloud-fundamentals.pdf"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/certificates/fortinet-cybersecurity-and-cloud-fundamentals.jpg" width="100%" alt="Fortinet certificate: Cybersecurity and Cloud Fundamentals"></a>
+<h3><a href="https://github.com/hurluis/portafolio/blob/main/public/certificates/fortinet-cybersecurity-and-cloud-fundamentals.pdf">Cybersecurity and Cloud Fundamentals</a></h3>
+<p>Today's threats and the basics of network and cloud security.</p>
+<p>August 2026</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/hurluis/portafolio/blob/main/public/certificates/fortinet-introduction-to-next-generation-firewall.pdf"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/certificates/fortinet-introduction-to-next-generation-firewall.jpg" width="100%" alt="Fortinet certificate: Introduction to Next Generation Firewall"></a>
+<h3><a href="https://github.com/hurluis/portafolio/blob/main/public/certificates/fortinet-introduction-to-next-generation-firewall.pdf">Introduction to Next Generation Firewall</a></h3>
+<p>What a next-generation firewall is and what its core features do.</p>
+<p>November 2026</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/hurluis/portafolio/blob/main/public/certificates/fortinet-fortigate-operator.pdf"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/certificates/fortinet-fortigate-operator.jpg" width="100%" alt="Fortinet certificate: FortiGate 7.6 Operator"></a>
+<h3><a href="https://github.com/hurluis/portafolio/blob/main/public/certificates/fortinet-fortigate-operator.pdf">FortiGate 7.6 Operator</a></h3>
+<p>Securing a network with the most common FortiGate features, practiced in simulations.</p>
+<p>November 2026</p>
+</td>
+</tr>
+</table>
+
 <a id="how-i-work"></a>
 
 ## How I work
@@ -179,6 +208,8 @@ Hola, soy Luis Miguel. Estudio Ingeniería de Sistemas en la Universidad de Mede
 - **[Huella Verde](https://huellaverde.co)** ([código](https://github.com/hurluis/Proyecto_HuellaVerde)): sitio con motor de animación propio en JavaScript, formulario asíncrono con antispam y datos estructurados.
 - **[LandingForge](https://github.com/hurluis/landingforge)**: de la foto de un producto a su página de venta, con IA. Construí la plataforma inicial y la página actual; Santiago González, el panel de administración, PostgreSQL y la accesibilidad.
 - **[Verificación de XWiki](https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects)**: pruebas unitarias, BDD y de extremo a extremo, SonarQube y Jenkins, en equipo.
+
+También terminé tres cursos de ciberseguridad de Fortinet: Cybersecurity and Cloud Fundamentals, Introduction to Next Generation Firewall y FortiGate 7.6 Operator.
 
 Trabajo como desarrollador full-stack con enfoque en QA automation.
 
