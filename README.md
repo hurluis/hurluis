@@ -74,10 +74,11 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 <p><a href="https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects">View tests</a></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://luismiguelgiraldo.vercel.app/#pruebas"><img src="./assets/recorrido-pruebas.webp" width="100%" alt="561 dominoes, one per test I wrote. One fails, turns red and stops the rest. Once fixed, the fallen ones draw a check mark."></a>
 <h3><a href="https://github.com/EritzSM/CocinaCompartida">Cocina Compartida</a></h3>
-<p>Recipe sharing platform built by a university team.</p>
-<p><b>My part:</b> quality. Frontend and backend unit tests, end-to-end tests with Cypress and Stagehand, and Docker Compose adjustments.</p>
-<p><code>Angular</code> <code>NestJS</code> <code>PostgreSQL</code> <code>Docker</code></p>
+<p>Recipe sharing platform built by a university team of four. The animation has one domino for each test I wrote.</p>
+<p><b>My part:</b> quality for 5 features, with 550+ automated tests. I designed the black-box and white-box cases first, then coded unit, API, regression, security and performance tests with the Screenplay pattern, browser tests in Cypress, AI-guided journeys in Stagehand and AI output evaluation in DeepEval.</p>
+<p><code>Cypress</code> <code>Jest</code> <code>Jasmine</code> <code>pytest</code> <code>Postman</code> <code>Stagehand</code> <code>DeepEval</code> <code>Angular</code> <code>NestJS</code></p>
 <p><a href="https://github.com/EritzSM/CocinaCompartida">View code</a></p>
 </td>
 </tr>
@@ -144,8 +145,8 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 </td>
 <td width="50%" valign="top">
 <h3>Testing and quality</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" width="36" height="36" alt="Playwright" title="Playwright">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cypress/69D3A7"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cypressio/cypressio-original.svg" width="36" height="36" alt="Cypress" title="Cypress"></picture>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg" width="36" height="36" alt="Vitest" title="Vitest">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/junit/junit-original.svg" width="36" height="36" alt="JUnit" title="JUnit">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cucumber/cucumber-plain.svg" width="36" height="36" alt="Cucumber (BDD)" title="Cucumber (BDD)">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sonarqube/sonarqube-original.svg" width="36" height="36" alt="SonarQube" title="SonarQube"></p>
-<p><code>Playwright</code> <code>Cypress</code> <code>Vitest</code> <code>JUnit</code> <code>Cucumber&nbsp;(BDD)</code> <code>SonarQube</code></p>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/playwright/playwright-original.svg" width="36" height="36" alt="Playwright" title="Playwright">&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/cypress/69D3A7"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cypressio/cypressio-original.svg" width="36" height="36" alt="Cypress" title="Cypress"></picture>&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jest/jest-plain.svg" width="36" height="36" alt="Jest" title="Jest">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pytest/pytest-original.svg" width="36" height="36" alt="pytest" title="pytest">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" width="36" height="36" alt="Postman" title="Postman">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vitest/vitest-original.svg" width="36" height="36" alt="Vitest" title="Vitest">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/junit/junit-original.svg" width="36" height="36" alt="JUnit" title="JUnit">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/cucumber/cucumber-plain.svg" width="36" height="36" alt="Cucumber (BDD)" title="Cucumber (BDD)">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sonarqube/sonarqube-original.svg" width="36" height="36" alt="SonarQube" title="SonarQube"></p>
+<p><code>Playwright</code> <code>Cypress</code> <code>Jest</code> <code>Vitest</code> <code>JUnit</code> <code>pytest</code> <code>Cucumber&nbsp;(BDD)</code> <code>Postman</code> <code>DeepEval</code> <code>SonarQube</code></p>
 </td>
 </tr>
 <tr>
@@ -243,6 +244,7 @@ Hola, soy Luis Miguel. Estudio Ingeniería de Sistemas en la Universidad de Mede
 - **[Tienda Jorge H. Restrepo](https://jorgehrestrepo.com)** ([código](https://github.com/hurluis/tienda-h-restrepo)): catálogo, pedidos por WhatsApp y panel de administración, con Clean Architecture y más de 1.400 pruebas automatizadas.
 - **[Huella Verde](https://huellaverde.co)** ([código](https://github.com/hurluis/Proyecto_HuellaVerde)): sitio con motor de animación propio en JavaScript, formulario asíncrono con antispam y datos estructurados.
 - **[LandingForge](https://github.com/hurluis/landingforge)**: de la foto de un producto a su página de venta, con IA. Construí la plataforma inicial y la página actual; Santiago González, el panel de administración, PostgreSQL y la accesibilidad.
+- **[Cocina Compartida](https://github.com/EritzSM/CocinaCompartida)**: más de 550 pruebas automáticas mías en un proyecto de cuatro personas, desde el diseño de los casos hasta las de API, seguridad, regresión, navegador e IA.
 - **[Verificación de XWiki](https://github.com/emmanuelcalad0615/xwiki-platform/tree/master/tests/vyv-objects)**: pruebas unitarias, BDD y de extremo a extremo, SonarQube y Jenkins, en equipo.
 
 También terminé tres cursos de ciberseguridad de Fortinet: Cybersecurity and Cloud Fundamentals, Introduction to Next Generation Firewall y FortiGate 7.6 Operator.
