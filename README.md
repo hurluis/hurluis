@@ -14,7 +14,7 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 <table>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://luismiguelgiraldo.vercel.app"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/images/scene-wall.jpg" width="100%" alt="The opening of my portfolio: a wall of 1,400 discs that spells I am Luis"></a>
+<a href="https://luismiguelgiraldo.vercel.app"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/images/scene-wall-en.jpg" width="100%" alt="The opening of my portfolio: a wall of 1,400 discs that spells I am Luis"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://luismiguelgiraldo.vercel.app">My portfolio, in 3D</a></h3>
