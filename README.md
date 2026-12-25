@@ -14,13 +14,13 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 <table>
 <tr>
 <td width="50%" valign="middle">
-<a href="https://luismiguelgiraldo.vercel.app/?lang=en"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/images/scene-wall.jpg" width="100%" alt="The opening of my portfolio: a wall of 1,400 discs that spells Soy Luis"></a>
+<a href="https://luismiguelgiraldo.vercel.app"><img src="https://raw.githubusercontent.com/hurluis/portafolio/main/public/images/scene-wall.jpg" width="100%" alt="The opening of my portfolio: a wall of 1,400 discs that spells I am Luis"></a>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://luismiguelgiraldo.vercel.app/?lang=en">My portfolio, in 3D</a></h3>
+<h3><a href="https://luismiguelgiraldo.vercel.app">My portfolio, in 3D</a></h3>
 <p>Scroll through my projects from the inside: a store that comes apart in layers, an order's journey through the system, and the tests that check it all. In English and Spanish, with my résumé.</p>
 <p><code>TypeScript</code> <code>Three.js</code> <code>Vite</code> <code>Playwright</code></p>
-<p><a href="https://luismiguelgiraldo.vercel.app/?lang=en">Visit site</a> · <a href="https://github.com/hurluis/portafolio">View code</a></p>
+<p><a href="https://luismiguelgiraldo.vercel.app">Visit site</a> · <a href="https://github.com/hurluis/portafolio">View code</a></p>
 </td>
 </tr>
 </table>
@@ -206,7 +206,7 @@ Three courses by the Fortinet Training Institute, matching its NSE 1, 2 and 3 le
 
 ## Contact
 
-[Portfolio](https://luismiguelgiraldo.vercel.app/?lang=en) · [LinkedIn](https://www.linkedin.com/in/luis-miguel-giraldo-hurtado) · [jorgehrestrepo.com](https://jorgehrestrepo.com) · [huellaverde.co](https://huellaverde.co)
+[Portfolio](https://luismiguelgiraldo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/luis-miguel-giraldo-hurtado) · [jorgehrestrepo.com](https://jorgehrestrepo.com) · [huellaverde.co](https://huellaverde.co)
 
 Spanish (native) and English (B2 level, certification in progress).
 
@@ -218,7 +218,7 @@ Spanish (native) and English (B2 level, certification in progress).
 
 Hola, soy Luis Miguel. Estudio Ingeniería de Sistemas en la Universidad de Medellín (2023-2027). Me gusta llevar un producto completo: entender qué necesita el negocio, construirlo, probarlo y ponerlo a funcionar.
 
-**Mi portafolio: [luismiguelgiraldo.vercel.app](https://luismiguelgiraldo.vercel.app)**
+**Mi portafolio: [luismiguelgiraldo.vercel.app](https://luismiguelgiraldo.vercel.app/?lang=es)**
 
 - **[Tienda Jorge H. Restrepo](https://jorgehrestrepo.com)** ([código](https://github.com/hurluis/tienda-h-restrepo)): catálogo, pedidos por WhatsApp y panel de administración, con Clean Architecture y más de 1.400 pruebas automatizadas.
 - **[Huella Verde](https://huellaverde.co)** ([código](https://github.com/hurluis/Proyecto_HuellaVerde)): sitio con motor de animación propio en JavaScript, formulario asíncrono con antispam y datos estructurados.
