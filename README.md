@@ -11,6 +11,8 @@
 
 Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, Colombia (2023-2027). I like taking a product all the way: understanding what the business needs, building it, testing it and putting it to work. I also run a Shopify store and manage paid ads, so I think about what happens after the release.
 
+**Open to remote roles with companies in any country**, in full-stack development or QA automation. Time zone: UTC-5.
+
 <table>
 <tr>
 <td width="50%" valign="middle">
@@ -99,8 +101,8 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 <td width="50%" valign="top">
 <h3><a href="https://github.com/JULILYHERRERA/AIRBNB_GESTION">Accommodation bookings</a></h3>
 <p>Booking app built by a university team and deployed to Kubernetes.</p>
-<p><b>My part:</b> backend, booking flow, Docker images and monitoring.</p>
-<p><code>FastAPI</code> <code>Docker</code> <code>Kubernetes</code> <code>Prometheus</code> <code>Grafana</code></p>
+<p><b>My part:</b> most of the Python backend (13 API endpoints), booking flow, Docker images and monitoring.</p>
+<p><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>Kubernetes</code> <code>Prometheus</code> <code>Grafana</code></p>
 <p><a href="https://github.com/JULILYHERRERA/AIRBNB_GESTION">View code</a></p>
 </td>
 <td width="50%" valign="top">
@@ -109,6 +111,22 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 <p><b>My part:</b> the Dockerfile and the Jenkinsfile that build and publish the image.</p>
 <p><code>Java</code> <code>Docker</code> <code>Jenkins</code></p>
 <p><a href="https://github.com/hurluis/spring-petclinic">View code</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/hurluis/liquidador_nomina">Payroll calculator</a></h3>
+<p>Python web app that calculates payroll and stores employees in PostgreSQL, built by a university team.</p>
+<p><b>My part:</b> most of the Flask app: routes, forms and results.</p>
+<p><code>Python</code> <code>Flask</code> <code>PostgreSQL</code></p>
+<p><a href="https://github.com/hurluis/liquidador_nomina">View code</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/hurluis/GeneradorLogs-Java">Server log analyzer</a></h3>
+<p>Console program that simulates requests to a server and analyzes them.</p>
+<p><b>My part:</b> the whole program, with a generator thread, a shared queue and a thread pool for the analysis.</p>
+<p><code>Java</code> <code>Concurrency</code> <code>Streams</code></p>
+<p><a href="https://github.com/hurluis/GeneradorLogs-Java">View code</a></p>
 </td>
 </tr>
 </table>
@@ -121,8 +139,8 @@ Hi, I'm Luis Miguel, a Systems Engineering student at Universidad de Medellín, 
 <tr>
 <td width="50%" valign="top">
 <h3>Web and mobile</h3>
-<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="36" height="36" alt="Flutter" title="Flutter"></p>
-<p><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code> <code>Python</code> <code>Flutter</code></p>
+<p><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" width="36" height="36" alt="TypeScript" title="TypeScript">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" width="36" height="36" alt="React" title="React">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nextjs/nextjs-original.svg" width="36" height="36" alt="Next.js" title="Next.js">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" width="36" height="36" alt="Node.js" title="Node.js">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" width="36" height="36" alt="Python" title="Python">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" width="36" height="36" alt="Java" title="Java">&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" width="36" height="36" alt="Flutter" title="Flutter"></p>
+<p><code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code> <code>Python</code> <code>Java</code> <code>Flutter</code></p>
 </td>
 <td width="50%" valign="top">
 <h3>Testing and quality</h3>
@@ -217,6 +235,8 @@ Spanish (native) and English (B2 level, certification in progress).
 <br>
 
 Hola, soy Luis Miguel. Estudio Ingeniería de Sistemas en la Universidad de Medellín (2023-2027). Me gusta llevar un producto completo: entender qué necesita el negocio, construirlo, probarlo y ponerlo a funcionar.
+
+**Busco trabajo remoto con empresas de cualquier país**, en desarrollo full stack o automatización de pruebas.
 
 **Mi portafolio: [luismiguelgiraldo.vercel.app](https://luismiguelgiraldo.vercel.app/?lang=es)**
 
